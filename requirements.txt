@@ -1,0 +1,2 @@
+# No runtime dependencies: FinTech Systems uses only the Python 3.12
+# standard library. (pytest is needed only to run the test suite.)
